@@ -22,6 +22,7 @@ Procura AI is an AI-powered procurement platform that helps small businesses mak
 
 <p align="center">
   
+  [![PayPal Sandbox](https://img.shields.io/badge/Payments-PayPal%20Sandbox-003087.svg)](https://www.paypal.com/)
   <img src="https://img.shields.io/badge/License-MIT-blue" alt="MIT License">
   <img src="https://img.shields.io/badge/Frontend-React%20%2B%20TypeScript-61DAFB" alt="React and TypeScript">
   <img src="https://img.shields.io/badge/Backend-Node.js%20%2B%20Express-339933" alt="Node.js and Express">
